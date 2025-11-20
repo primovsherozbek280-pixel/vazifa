@@ -56,7 +56,7 @@ int main()
     printf("\t|----------------------------------------------------|\n");
 	int a;
 
-	printf("\n Qaysi kurs haqida batafsil malumot berib otsam boladi tartib raqamini yozing : \n");
+	printf("\n Assalomu alaykum qaysi kurs haqida batafsil malumot berib otsam boladi tartib raqamini yozing :\n\n");
         scanf("%d",&a);
 	switch(a)
              {
@@ -74,7 +74,8 @@ int main()
               default:
 
                    printf("\nBUNAQA KURSIMIZ YUQ HOZIRCHA RUYXATNI QATA KO'ZDAN KECHIRISHIZNI SURAYMIZ !!!\n");
-return 0;
+                  scanf("\n" );
+return main();
            }
 		char ism[100];
 		char raqam[50];
@@ -82,11 +83,11 @@ return 0;
 
 		puts("\n");
 		scanf("%d", &b);
-		while (getchar() != '\n');
+//		while (getchar() != '\n');
 	if (b == 1) {
     do{
         printf("\nMARHAMAT TO'LIQ ISM FAMILYANGIZNI KIRITING : \n");
-        scanf("%[^\n]%*c", ism);
+        scanf(" %[^\n]%*c", ism);
 
         if (!checkIsm(ism)){
            printf("Xatolik! Ism faqat harflardan iborat bo'lishi kerak!");
@@ -95,7 +96,7 @@ return 0;
 
       do{
         printf("\nMARHAMAT TELEFON RAQAMINGIZNI KIRITING : \n");
-        scanf("%[^\n]%*c", raqam);
+        scanf(" %[^\n]%*c", raqam);
       if(!checkNumber(raqam)){
     printf("Xatolik! Telefon raqam faqat sonlardan iborat bo'lishi kerak ");
 		  }
